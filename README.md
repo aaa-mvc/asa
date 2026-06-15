@@ -92,4 +92,4 @@ Built with [SOP](https://github.com/aaa-mvc/sop) — the same 8-round adversaria
 ---
 
 *ASA — Skill → Business Engine. Part of the AAA ecosystem.*
-*MIT License · 78 skills · 6 dimensions · ¥0.27 full pipeline*
+*MIT License · 78 skills adapted from [RedAct](https://github.com/XuShuwenn/RedAct) by XuShuwenn et al. · [Full attribution](ATTRIBUTION.md)*
