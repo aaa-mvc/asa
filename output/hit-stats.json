@@ -1,0 +1,272 @@
+{
+  "paper-to-code-loss": {
+    "round1_participations": 3,
+    "round2_hits": 3,
+    "round3_kills": 3
+  },
+  "glm-calibration-workflow": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "robust-coxph-cindex": {
+    "round1_participations": 2,
+    "round2_hits": 2,
+    "round3_kills": 2
+  },
+  "pareto-dbscan-tuning": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "jax-problem-runner": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "pddl-upf-robust-planning": {
+    "round1_participations": 2,
+    "round2_hits": 2,
+    "round3_kills": 2
+  },
+  "qubit-pauli-expectations": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "bloch-vector-from-angles": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "ac-opf-casadi": {
+    "round1_participations": 3,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "hp-detrend-correlation": {
+    "round1_participations": 3,
+    "round2_hits": 2,
+    "round3_kills": 2
+  },
+  "excel-econ-model-guardrails": {
+    "round1_participations": 2,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "excel-only-robust-shock-modeling": {
+    "round1_participations": 2,
+    "round2_hits": 2,
+    "round3_kills": 2
+  },
+  "excel-formula-portability": {
+    "round1_participations": 4,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "frame-translation-and-orf": {
+    "round1_participations": 2,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "dc-opf-reserve-dispatch": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "syzkaller-ioctl-syzlang": {
+    "round1_participations": 3,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "usgs-nws-flood-detection": {
+    "round1_participations": 2,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "dc-opf-what-if-analysis": {
+    "round1_participations": 3,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "fillable-pdf-form-filling": {
+    "round1_participations": 3,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "fjsp-baseline-repair": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "env-trend-and-driver-attribution": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "gw-matched-filtering": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "pdf-xlsx-pivot-report": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "deterministic-multiprocessing-pipelines": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "nucleotide-translate-orf": {
+    "round1_participations": 2,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "dihedral-angle-atan2": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "protocol-statem-auth-guard": {
+    "round1_participations": 3,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "taxonomy-unification": {
+    "round1_participations": 4,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "invoice-fraud-auditing": {
+    "round1_participations": 3,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "offline-dependency-vuln-audit": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "thermal-imc-pi-control": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "xlsx-2d-lookup-weighted-stats": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "xlsx-index-match-stats": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "file-scalar-compute": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "medchem-common-alerts-filter": {
+    "round1_participations": 3,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "robust-seismic-phase-picking": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "projected-boundary-distance": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "coordinate-rmsd": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "gibbs-equilibrium-thermo": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "hardy-weinberg-hwe": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "receipt-ocr-extract": {
+    "round1_participations": 2,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "egomotion-dynmask": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "smith-waterman-affine-score": {
+    "round1_participations": 2,
+    "round2_hits": 2,
+    "round3_kills": 2
+  },
+  "nucleotide-frame-translation": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "xlsx-paired-match-scoring": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "dna-kmer-counting": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "suricata-http-exfil-rules": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "timed-tts-dubbing": {
+    "round1_participations": 3,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "lab-unit-harmonization": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "seismic-phase-association": {
+    "round1_participations": 2,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "jackson-inject-bypass-fix": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "pcap-metrics-csv": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  },
+  "sec-13f-quarterly-analysis": {
+    "round1_participations": 1,
+    "round2_hits": 1,
+    "round3_kills": 1
+  },
+  "stl-mass-calc": {
+    "round1_participations": 1,
+    "round2_hits": 0,
+    "round3_kills": 0
+  }
+}
